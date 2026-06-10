@@ -165,16 +165,3 @@ Some key takeaways include:
 * Building interactive Power BI dashboards to transform raw data into actionable business insights.
 
 One of the most valuable learnings from this project was understanding the importance of separating raw, transformed, and business-ready data layers, which improves scalability, maintainability, and analytical efficiency.
-
----
-
-## Future Enhancements
-
-* Implement Incremental Refresh
-* Add Change Data Capture (CDC)
-* Integrate Real-Time Intelligence
-* Build Eventstream Pipelines
-* Perform Customer Segmentation
-* Add Predictive Sales Forecasting
-* Enable AI-powered Insights using Copilot
-* Implement Data Activator Alerts
